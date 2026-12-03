@@ -3,8 +3,9 @@ int main()
 {
 int i, j;
 char str[81];
+gets(str);
 i = j = 0;
-while ((str[i]=getchar() )!= '\0') 
+while (str[i]!= '\0') 
 {
   if(str[i] != ' ' )
   {
