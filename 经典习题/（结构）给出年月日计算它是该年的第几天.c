@@ -8,7 +8,7 @@ int days(struct  date *);  /*函数原型声明*/
 int main() 
 { struct  date  d1; 
 printf("Enter year,month,day:"); 
-scanf("%d%d%d",&d1.year,&d1.month,&d1.day); 
+scanf("%d %d %d",&d1.year,&d1.month,&d1.day); 
 printf("是第%d天", days(&d1) );    /*函数调用*/ 
 return 0;
 }
