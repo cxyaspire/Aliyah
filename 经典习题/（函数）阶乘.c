@@ -10,7 +10,7 @@ return 0;
 
 int jiecheng(int a)
 {int c;
- if(a==0||a==1)
+ if(a==0||a==1)//注意特殊情况
   c=1;
  else
   if(a<0)
