@@ -1,8 +1,10 @@
+#include <stdio.h>
 int main()
 { int i, flag, x; int a[5];
+ //输入数组元素
  printf ( "Enter 5 integers: ");
  for (i=0;i<5;i++) 
-   scanf ("%d", &a[i]);
+   scanf("%d", &a[i]);
  printf ("Enter x: "); 
  scanf ("%d", &x);
  flag = 0;
